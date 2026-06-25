@@ -1,2 +1,2 @@
 # Codalyze
-An npm package that summarize the code.
+Created a modular NPM package that parses codebases and generates server-side page summaries for faster project understanding.
