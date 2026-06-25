@@ -1,2 +1,3 @@
 # Codalyze
-Created a modular NPM package that parses codebases and generates server-side page summaries for faster project understanding.
+Created Codalyze, a lightweight NPM package for automated code parsing and server-side page summarization.
+Helps developers quickly understand project structure and backend logic.
